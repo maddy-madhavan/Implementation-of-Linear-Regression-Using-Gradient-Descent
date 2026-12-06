@@ -1,4 +1,4 @@
-# Implementation-of-Linear-Regression-Using-Gradient-Descent
+[# Implementation-of-Linear-Regression-Using-Gradient-Descent
 
 ## AIM:
 To write a program to predict the profit of a city using the linear regression model with gradient descent.
@@ -26,8 +26,8 @@ To write a program to predict the profit of a city using the linear regression m
 ```
 /*
 Program to implement the linear regression using gradient descent.
-Developed by: Rafshaan ahmed A
-RegisterNumber:  212224230214
+Developed by: MADHAVAN K
+RegisterNumber:  212224220054
 
 import numpy as np
 import pandas as pd
@@ -73,3 +73,4 @@ print(f"Predicted value: {pre}")
 
 ## Result:
 Thus the program to implement the linear regression using gradient descent is written and verified using python programming.
+](https://github.com/maddy-madhavan/Implementation-of-Simple-Linear-Regression-Model-for-Predicting-the-Marks-Scored/blob/main/README.md)
